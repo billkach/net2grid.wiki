@@ -21,7 +21,7 @@ What are the key strengths of each person on the team?
 * I would like to develop my coding proficiency in bash, python, and PowerShell.
 
 **_Knowing that every person in your team needs to understand all aspects of the project, how do you plan to approach the day-to-day work?_**
-Meetings at the beginning, middle and end of the day to report progress, discuss tasks, 
+* Meetings at the beginning, middle and end of the day to report progress, discuss tasks, work together.
 
 <br>
 
@@ -67,26 +67,26 @@ Your team should agree on a process for handing disagreements, should they arise
 
 **_What will be your group’s process to resolve conflict, when it arises?_**
 
-Majority vote for resolving minor conflicting ideas/interests
-For more significant conflict, employ the Quality competency as a framework to navigate the conflict, employ instructors if necessary for mediation.\
+* Majority vote for resolving minor conflicting ideas/interests
+* For more significant conflict, employ the Quality competency as a framework to navigate the conflict, employ instructors if necessary for mediation.
 
 
 **_What will your team do if one person is taking over the project and not letting the other members contribute?_**
-We are planning to employ a consistent checklist of check in questions during our daily meetings to mitigate this potential.
+* We are planning to employ a consistent checklist of check in questions during our daily meetings to mitigate this potential.
 
 
 **_How will you approach each other and the challenges of the project knowing that it is impossible for all members to be at the exact same place in understanding and skill level?_**
-Everyone doing the work together, individually on their personal Lab PCs, take the meeting times to talk about what we did, ask questions about why and how things are working the way they are.
+* Everyone doing the work together, individually on their personal Lab PCs, take the meeting times to talk about what we did, ask questions about why and how things are working the way they are.
 
 
 
 **_How will you raise concerns to members who are not adequately contributing?_**
-It's important to separate personal and professional, sometimes professional can be much more direct. Acknowledging that and being ready to speak and be addressed directly/objectively for the purpose of keeping things moving along will aid in our ability to realize the best outcome.
+* It's important to separate personal and professional, sometimes professional can be much more direct. Acknowledging that and being ready to speak and be addressed directly/objectively for the purpose of keeping things moving along will aid in our ability to realize the best outcome.
 
 
 
 **_How and when will you escalate the conflict if your resolution attempts are unsuccessful?_**
-Defer to instructors if conflict is sustained.
+* Defer to instructors if conflicts persist.
 
 <br>
 
@@ -96,16 +96,17 @@ Before beginning to tackle the project, determine how your group will communicat
 
 **_What hours will you be available to communicate?_**
 
-General hours for communcation will be between 9-6 
+* General hours for communication will be between 9-6 
 
-Kwesi:  Mon-Tues-Wed Unavailable from 4-7, otherwise available between 7-9 
-Marcus: Generally available between 9-6, flexible on the weekends
-Bill: 8:30-7P each day, weekends are flexible.
+<br>
+
+* **Kwesi:**  Mon-Tues-Wed Unavailable from 4-7, otherwise available between 7-9 
+* **Marcus:** Generally available between 9-4, flexible on the weekends.
+* **Bill:** 8:30-7P each day, weekends are flexible.
 
 **_What platforms will you use to communicate (ie. Slack, phone …)?_**
-Discord server for general communication
-
-Slack best for individual communication for each teammate.
+* Discord server for general communication
+* Slack best for individual communication for each teammate.
 
 **_How often will you take breaks?_**
 * 10 min breaks once every hour.
@@ -151,14 +152,19 @@ Plan out what your team’s Git workflow looks like for coding tasks.
 * Bill created a new repo on his user account and sent collaborator invitations to Marcus and Kwesi.
 
 **_What is your Git flow?_**
-* Bill will create initial templates; pull requests will be employed as the script evolves to track changes.
+* Bill will create initial templates in main branch, Kwesi and Marcus will clone the project repo to their local machines and create branches as needed to push revised scripts up to the repo.  PR review workflow will be employed to generate discussion around each person's commits to the original script in order to come to consensus on the revisions before merging to the main branch. In short, pull request review workflow will be employed as the script evolves to track changes.
 
 **_Will you be using a PR review workflow? If so, consider:_**
+* Yes.
 
 **_How many people must review a PR?_**
+* 2 must review a PR, which ensures that all members are involved in decision making and review.
 
 **_Who merges PRs?_**
+* Bill
 
 **_How often will you merge?_**
+* Once daily after consensus reached.
 
 **_How will you communicate that it’s time to merge?_**
+* Afternoon check ins prior to instructor sitreps will be the time for us to exercise this communication.
