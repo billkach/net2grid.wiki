@@ -148,8 +148,10 @@ Plan out what your team’s Git workflow looks like for coding tasks.
 * Our PowerShell script for automating DC promotion and AD OU/User population
 
 **_How will you share the repository with your teammates?_**
+* Bill created a new repo on his user account and sent collaborator invitations to Marcus and Kwesi.
 
 **_What is your Git flow?_**
+* Bill will create initial templates; pull requests will be employed as the script evolves to track changes.
 
 **_Will you be using a PR review workflow? If so, consider:_**
 
