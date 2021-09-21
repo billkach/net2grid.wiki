@@ -1,6 +1,4 @@
-# IT Infrastructure Proposal Prep #1 for NET2GRID
-
-## Cooperation Plan
+# Cooperation Plan toward NET2GRID core IT Infrastructure redevelopment.
 
 What are the key strengths of each person on the team?
 
